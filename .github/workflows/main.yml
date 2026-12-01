@@ -12,9 +12,9 @@ jobs:
         - name: .net version
           uses: actions/setup-dotnet@v3
           with:
-            dotnet-version: '7.0.x'
+            dotnet-version: '10.0.x'
         - name: Build with dotnet
-          run: dotnet build --configuration Release
+          run: dotnet build src/myWebApp.csproj --configuration Release
         
         - name : Log in to Docker Hub
           uses: docker/login-action@v2
